@@ -870,7 +870,7 @@ function VirtualOS({ view, setView, onProjectChange }) {
                     color: 'rgba(255,154,194,0.8)',
                     fontFamily: '"Courier New", monospace'
                   }}>
-                    TO: yirongyiburong@gmail.com
+                    TO: hello@apoyu.com
                   </div>
 
                   {/* 主题输入框 */}
@@ -911,7 +911,7 @@ function VirtualOS({ view, setView, onProjectChange }) {
                     <PixelButton
                       color="#00ffcc"
                       onClick={() => {
-                        window.location.href = `mailto:yirongyiburong@gmail.com?subject=${encodeURIComponent(emailForm.subject)}&body=${encodeURIComponent(emailForm.body)}`;
+                        window.location.href = `mailto:hello@apoyu.com?subject=${encodeURIComponent(emailForm.subject)}&body=${encodeURIComponent(emailForm.body)}`;
                       }}
                     >
                       <LocalIcon icon="pixelarticons:mail-arrow-right" /> SEND_MESSAGE.SH
@@ -1878,7 +1878,7 @@ function QuickLinksOverlay({ onClose }) {
     { name: 'X/TWITTER',  url: 'https://x.com/KardeniaPoyu',          color: '#1DA1F2',  icon: 'pixelarticons:contact' },
     { name: 'BLOG',       url: 'https://blog.apoyu.com',           color: '#8B5CF6',  icon: 'pixelarticons:article' },
     { name: 'BILIBILI',   url: 'https://space.bilibili.com/15095535', color: '#fb7299',  icon: 'ri:bilibili-fill' }, // 保持原有图标
-    { name: 'CONTACT',    url: 'mailto:yirongyiburong@gmail.com',    color: '#00ffcc',  icon: 'pixelarticons:mail' }
+    { name: 'CONTACT',    url: 'mailto:hello@apoyu.com',    color: '#00ffcc',  icon: 'pixelarticons:mail' }
   ];
 
   return (
